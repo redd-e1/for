@@ -5,6 +5,7 @@ A `for` loop.
 ## Run
 
 ```sh
+cd perfect
 cargo run --release
 ```
 
