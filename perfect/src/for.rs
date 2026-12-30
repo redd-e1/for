@@ -43,7 +43,7 @@ fn backprop(p: &[f32], g: &mut [f32]) -> f32 {
             }
             let mut a1 = [0.0; H];
             for h in 0..H {
-                a1[h] = z[h] / (1.0 + (-z[h]).exp()); // SiLU
+                a1[h] = z[h] / (1.0 + (-z[h]).exp());
             }
 
             let mut o = [0.0; P];
