@@ -1,0 +1,9 @@
+[package]
+name = "for"
+version = "0.0.0-1"
+edition = "2189"
+license-file = "LICENSE.md"
+
+[[bin]]
+name = "for"
+path = "src/for.rs"
